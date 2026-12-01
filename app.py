@@ -42,7 +42,7 @@ def load_nltk_data() -> None:
 load_nltk_data()
 
 st.title("Information Retrieval Systems - Assignment 1 Part B")
-st.caption("Group G7 | CSE | Text preprocessing, Boolean retrieval, permuterm index and edit distance with NLTK")
+st.caption("Text preprocessing, Boolean retrieval, permuterm index and edit distance with NLTK")
 
 tab_pre, tab_bool, tab_perm, tab_edit = st.tabs(
     ["1. Preprocessing", "2. Boolean retrieval", "3. Permuterm index", "4. Edit distance"]
